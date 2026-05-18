@@ -21,7 +21,7 @@ HERE = Path(__file__).parent
 LEGAL = HERE.parent / "legal"
 
 # ── Branding / merchant ────────────────────────────────────────────────
-SUPPORT_EMAIL = "stevengijsman@gmail.com"   # swap to support@lockedin.app when domain is live
+SUPPORT_EMAIL = "info@ampire.co"   # swap to support@lockedin.app when domain is live
 PRIVACY_EMAIL = SUPPORT_EMAIL
 LEGAL_EMAIL   = SUPPORT_EMAIL
 TODAY         = date.today().strftime("%B %-d, %Y")
